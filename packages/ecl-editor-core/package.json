@@ -52,10 +52,10 @@
     }
   },
   "devDependencies": {
-    "monaco-editor": "^0.57.0",
+    "monaco-editor": "^0.58.0",
     "typescript": "^6.0.2",
     "vite": "^8.2.2",
     "vite-plugin-dts": "^5.1.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
